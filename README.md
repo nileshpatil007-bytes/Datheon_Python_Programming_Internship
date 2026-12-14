@@ -64,11 +64,11 @@ python --version
 
 ## 📊 Sample Output (`performance_summary.csv`)
 
-| Ticker | Quantity | Invested Value | Current Value | Net P&L | ROI (%) | Allocation (%) |
+| Ticker         | Shares     | Avg. buy    | Current   | Market value    | Gain/loss  | Gain/loss % |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| **TCS** | 10 | 35,000.00 | 38,500.00 | +3,500.00 | +10.00% | 38.42% |
-| **INFY** | 25 | 35,000.00 | 38,000.00 | +3,000.00 | +8.57% | 37.92% |
-| **HDFCBANK** | 15 | 24,000.00 | 23,700.00 | -300.00 | -1.25% | 23.65% |
+| ABT            |    10 $ |   150.00 $  |  104.10 $  |   1,041.00 $ |  -459.00    |  -30.60% |
+| MMM            |    15 $ |   120.00 $  |  186.55 $  |   2,798.25 $ |   998.25    |   55.46% |
+| ALB            |    22 $ |   180.00 $  |   78.61 $  |   1,729.42 $ | -2,230.58   |  -56.33% |
 
 ## 🔮 Future Enhancements
 * Add support for multiple buy/sell transactions per ticker to calculate weighted average buy prices.
