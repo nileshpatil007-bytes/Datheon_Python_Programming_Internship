@@ -17,4 +17,60 @@ This project is a classic word guessing game in which players try to solve the h
  3. Type a single letter and press "Enter".
  4. Keep guessing until you complete the word or run out of tries.
  5. Then press 'y' to continue the game Or 'n' to exit the game
-    
+
+# Task_2
+
+## 📌 Overview
+This project provides a simple, fast way to manage and evaluate stock investments without relying on external libraries or paid APIs. By leveraging Python's built-in `csv` module and standard File I/O operations, it reads trade logs and current market prices from CSV files to generate an accurate summary of your portfolio's financial health.
+
+## ✨ Key Features
+* **Zero External Dependencies:** Built 100% with Python's standard library—no `pip install` required.
+* **Automated P&L Calculations:** Computes total invested capital, current market value, absolute profit/loss, and percentage returns (ROI %) per stock and across the entire portfolio.
+* **Portfolio Weightage:** Calculates the percentage allocation of each stock relative to the total portfolio value.
+* **CSV Report Export:** Automatically writes calculated performance metrics to an output summary CSV file for easy viewing or archiving.
+
+## 🛠️ Tech Stack
+* **Language:** Python 3.x
+* **Modules & Concepts:** `csv` module (`DictReader` / `DictWriter`), Standard File I/O (`open()`, context managers)
+
+## 🚀 Getting Started
+
+### Prerequisites
+Ensure you have **Python 3** installed on your system:
+```bash
+python --version
+```
+
+### Setup & Execution
+1. **Clone the repository:**
+   ```bash
+   git clone https://github.com
+   cd stock-portfolio-tracker
+   ```
+2. **Prepare your input CSV:**
+   Add your stock details to `data/portfolio.csv` following this format:
+   ```csv
+   Ticker,Quantity,Buy_Price,Current_Price
+   TCS,10,3500.00,3850.00
+   INFY,25,1400.00,1520.00
+   HDFCBANK,15,1600.00,1580.00
+   ```
+3. **Run the tracker:**
+   ```bash
+   python tracker.py
+   ```
+4. **View results:**
+   Check the console output for a quick breakdown or open `data/performance_summary.csv` for the exported report.
+
+## 📊 Sample Output (`performance_summary.csv`)
+
+| Ticker | Quantity | Invested Value | Current Value | Net P&L | ROI (%) | Allocation (%) |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| **TCS** | 10 | 35,000.00 | 38,500.00 | +3,500.00 | +10.00% | 38.42% |
+| **INFY** | 25 | 35,000.00 | 38,000.00 | +3,000.00 | +8.57% | 37.92% |
+| **HDFCBANK** | 15 | 24,000.00 | 23,700.00 | -300.00 | -1.25% | 23.65% |
+
+## 🔮 Future Enhancements
+* Add support for multiple buy/sell transactions per ticker to calculate weighted average buy prices.
+* Include CLI menu options to interactively add or update holdings directly from the terminal.
+* Implement basic error handling for missing files or malformed CSV rows.
